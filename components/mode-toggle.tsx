@@ -14,7 +14,7 @@ import {
 
 export function ModeToggle() {
   const { setTheme, theme } = useTheme();
-  const [isRotating, setIsRotating] = useState(false);
+  const [isRotating, setIsRotating] = React.useState(false);
 
   const handleThemeChange = (newTheme: string) => {
     setIsRotating(true);
